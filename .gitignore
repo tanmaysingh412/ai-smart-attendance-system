@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+env/
+
+# Environment variables and credentials
+.env
+*.env
+!.env.example
+
+# Personal and biometric data
+dataset/*
+!dataset/.gitkeep
+trainer/*
+!trainer/.gitkeep
+students.txt
+*.db
+*.sqlite
+*.sqlite3
+*.sql.gz
+*.csv
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
